@@ -387,8 +387,35 @@
   align-items: center;
 }
 
-.edition-shop h2 {
-  max-width: 12ch;
+.edition-shop-catalog {
+  font-size: 0.9rem;
+}
+
+.edition-shop-catalog a {
+  color: var(--edition-wine);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.edition-product-hero h1 {
+  font-size: clamp(2.65rem, 4.55vw, 5rem);
+  letter-spacing: -0.045em;
+  line-height: 0.99;
+}
+
+.edition-product-buy {
+  margin-top: 1.5rem;
+  color: var(--edition-paper);
+  background: var(--edition-wine);
+}
+
+.edition-product-buy:hover {
+  background: var(--edition-night);
+}
+
+.edition-product-hero .edition-product-price-note {
+  margin-top: 0.55rem;
+  font-size: 0.9rem;
 }
 
 .edition-callout {
