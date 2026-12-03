@@ -24,7 +24,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Sentinel Caseworks | OCBS Portfolio</title>
     <meta name="description" content="Explore Sentinel Caseworks, a secure local investigation workspace for case intake, authority review, encrypted evidence, timelines, reporting, integrity checks, and optional local AI.">
-    <meta name="theme-color" content="#071119">
+    <meta name="theme-color" content="#1c1514">
     <link rel="canonical" href="https://orahoodcbs.com/portfolio-sentinel.html">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Sentinel Caseworks | OCBS Portfolio">
@@ -37,8 +37,9 @@
     <meta name="twitter:image" content="https://orahoodcbs.com/assets/portfolio/sentinel/sentinel-caseworks-hero.png">
     <link rel="icon" type="image/png" href="./orahood-logo.png">
     <link rel="stylesheet" href="./styles.css?v=20261203-classical">
+    <link rel="stylesheet" href="./editorial.css?v=20261203-overhaul">
   </head>
-  <body data-page="portfolio" class="sentinel-detail-page">
+  <body data-page="portfolio" class="sentinel-detail-page site-edition">
     <a class="skip-link" href="#mainContent">Skip to main content</a>
 
     <svg class="icon-sprite" aria-hidden="true">
@@ -50,16 +51,25 @@
       <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
     </svg>
 
-    <header class="site-header" data-header>
-      <a class="brand" href="./home.html" aria-label="Orahood Custom Business Solutions home">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-text"><span class="brand-name">Orahood</span><span class="brand-subtitle">Custom Business Solutions</span></span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span><span></span></button>
-      <nav id="primaryNav" class="primary-nav" aria-label="Primary navigation">
-        <a href="./home.html">Home</a><a href="./about.html">About</a><a href="./services.html">Services</a><a href="./process.html">Process</a><a href="./portfolio.html" aria-current="page">Portfolio</a><a href="https://payhip.com/OrahoodCustomBusinessSolutions">Shop</a><a href="./contact.html">Contact</a>
-      </nav>
-      <div class="header-actions"><a class="header-cta" href="./contact.html"><svg aria-hidden="true"><use href="#icon-mail"></use></svg><span>Contact</span></a></div>
+    <header class="edition-header" data-header>
+      <div class="edition-shell edition-header-inner">
+        <a href="./" class="edition-brand" aria-label="Orahood Custom Business Solutions home">
+          <span class="edition-shield" aria-hidden="true"></span>
+          <span><strong>Orahood</strong><small>Custom Business Solutions</small></span>
+        </a>
+        <button class="nav-toggle edition-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primaryNav" class="primary-nav edition-nav" aria-label="Primary navigation">
+          <a href="./services.html">Services</a>
+          <a href="./portfolio.html" aria-current="page">Work</a>
+          <a href="./process.html">Process</a>
+          <a href="./about.html">About</a>
+          <a href="https://payhip.com/OrahoodCustomBusinessSolutions">Shop</a>
+          <a class="edition-mobile-contact" href="./contact.html#contactForm">Start a project</a>
+        </nav>
+        <a class="edition-button edition-button-outline edition-header-contact" href="./contact.html#contactForm">Start a project</a>
+      </div>
     </header>
 
     <main id="mainContent">
@@ -167,7 +177,30 @@
 
     <dialog id="mediaLightbox" class="media-lightbox" aria-labelledby="lightboxTitle" aria-describedby="lightboxDescription"><div class="lightbox-frame"><button class="lightbox-close" type="button" aria-label="Close image"><svg aria-hidden="true"><use href="#icon-close"></use></svg></button><img id="lightboxImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt=""><div class="lightbox-caption"><h2 id="lightboxTitle">Portfolio image</h2><p id="lightboxDescription">Selected portfolio image details.</p></div></div></dialog>
 
-    <footer class="site-footer"><div class="section-shell footer-shell"><a class="brand footer-brand" href="./home.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">Orahood</span><span class="brand-subtitle">Custom Business Solutions</span></span></a><div class="footer-summary"><p>Practical, local-first software for small businesses that need clearer operations, trustworthy data, and systems they can own.</p><p class="copyright">&copy; <span data-current-year></span> Orahood Custom Business Solutions. Founder-led software consulting based in Newcastle, Oklahoma.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="./services.html">Services</a><a href="./process.html">Process</a><a href="./portfolio.html">Portfolio</a><a href="./about.html">About</a><a href="https://payhip.com/OrahoodCustomBusinessSolutions">Shop</a><a href="./contact.html">Contact</a></nav><nav class="footer-legal" aria-label="Legal and trust links"><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a><a href="./accessibility.html">Accessibility</a></nav></div></footer>
-    <script src="./script.js?v=20260718-portfolio-expansion" defer></script>
+    <footer class="edition-footer">
+      <div class="edition-shell">
+        <div class="edition-footer-primary">
+          <a href="./" class="edition-brand edition-footer-brand" aria-label="Orahood Custom Business Solutions home">
+          <span class="edition-shield" aria-hidden="true"></span>
+          <span><strong>Orahood</strong><small>Custom Business Solutions</small></span>
+        </a>
+          <nav aria-label="Footer navigation">
+            <a href="./portfolio.html">Work</a>
+            <a href="https://payhip.com/OrahoodCustomBusinessSolutions">Shop</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+          </nav>
+        </div>
+        <div class="edition-footer-meta">
+          <p>&copy; <span data-current-year></span> Orahood Custom Business Solutions · Newcastle, Oklahoma</p>
+          <nav aria-label="Legal and trust links">
+            <a href="./privacy.html">Privacy</a>
+            <a href="./terms.html">Terms</a>
+            <a href="./accessibility.html">Accessibility</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+    <script src="./script.js?v=20261203-overhaul" defer></script>
   </body>
 </html>

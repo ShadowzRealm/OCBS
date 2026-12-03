@@ -22,53 +22,34 @@ const SITE_CONFIG = {
 
 const SERVICES = [
   {
-    title: "Assess and Clean Data",
-    problem: "Reports disagree, source files are messy, or nobody fully trusts the numbers.",
-    provides: "OCBS reviews the files, cleans and restructures data, documents definitions, and identifies gaps before building on top of it.",
-    outcome: "Your team gets a clearer source foundation for decisions, reporting, and future system work.",
-    icon: "icon-grid"
+    id: "workflow-tools",
+    title: "Applications & databases",
+    description: "Replace fragile spreadsheets and repeated data entry with a desktop or web application built around your workflow. A structured database keeps the operating record in one place."
   },
   {
-    title: "Build the Source of Truth",
-    problem: "Spreadsheets are acting like a database and the operating record is becoming fragile.",
-    provides: "OCBS designs practical local databases or appropriate structured data models with clear relationships and ownership.",
-    outcome: "Data entry, reporting, and auditability can work from a more reliable foundation.",
-    icon: "icon-database"
+    id: "reporting",
+    title: "Reporting & dashboards",
+    description: "Connect recurring reports to the records behind them and document how key numbers are calculated. See trends and exceptions without rebuilding the same report every week."
   },
   {
-    title: "Create Workflow Tools",
-    problem: "Daily work depends on manual steps, repeated entry, or files that were never meant to run operations.",
-    provides: "OCBS builds simple desktop or web workflow tools when they reduce operating friction and protect the source data.",
-    outcome: "Staff can use a clearer process instead of rebuilding the same fragile workarounds.",
-    icon: "icon-gear"
+    id: "automation",
+    title: "Workflow automation",
+    description: "Cut repetitive work by automating report refreshes, exports, validation checks, and handoffs between the tools your team already uses."
   },
   {
-    title: "Report Decisions",
-    problem: "Owners and leaders need a clear view of performance without digging through raw files.",
-    provides: "OCBS designs dashboards and recurring reports tied to known definitions, source data, and practical questions.",
-    outcome: "The business can see trends, exceptions, and priorities faster and explain them more consistently.",
-    icon: "icon-chart"
+    id: "data-cleanup",
+    title: "Data cleanup & validation",
+    description: "Reconcile conflicting files, simplify messy records, and document definitions before using the data for reporting or a new system."
   },
   {
-    title: "Automate Routine Work",
-    problem: "Staff rebuild reports, copy files, clean the same data, or repeat avoidable manual checks.",
-    provides: "OCBS automates refreshes, exports, validation checks, templates, and routine workflow steps.",
-    outcome: "The team spends less time on repetitive work and more time using the information.",
-    icon: "icon-gear"
+    id: "systems-assessment",
+    title: "Consulting & assessment",
+    description: "Review the current tools and data, compare options, and identify a realistic scope. For more complex projects, OCBS can propose a paid systems assessment."
   },
   {
-    title: "Support and Maintain",
-    problem: "A useful system still needs clear documentation, backups, updates, and support boundaries.",
-    provides: "OCBS offers scoped maintenance, documentation support, checkups, and small improvements after launch.",
-    outcome: "Systems stay understandable and useful instead of becoming another unsupported black box.",
-    icon: "icon-file"
-  },
-  {
-    title: "Consulting and Systems Assessment",
-    problem: "It is not always clear whether the right answer is cleanup, reporting, automation, a database, or no custom build.",
-    provides: "OCBS helps define the problem, compare practical options, and scope a paid assessment when deeper review is needed.",
-    outcome: "Projects start with the business need instead of unnecessary technical theater.",
-    icon: "icon-users"
+    id: "maintenance",
+    title: "Support & maintenance",
+    description: "Get help with documentation, backups, checkups, and small improvements. Ongoing support is scoped to the work your team needs."
   }
 ];
 
@@ -270,22 +251,15 @@ function setupNavigation() {
   });
 }
 
-/** Render service cards from SERVICES into pages that provide #servicesList. */
+/** Render the service descriptions and their link targets on the Services page. */
 function renderServices() {
   const target = document.querySelector("#servicesList");
   if (!target) return;
 
   target.innerHTML = SERVICES.map((service) => `
-    <article class="service-item">
-      <span class="service-icon" aria-hidden="true"><svg><use href="#${escapeAttribute(service.icon)}"></use></svg></span>
-      <div>
-        <h3>${escapeHTML(service.title)}</h3>
-        <p>${escapeHTML(service.problem)}</p>
-        <dl class="service-outcomes">
-          <div><dt>Provides</dt><dd>${escapeHTML(service.provides)}</dd></div>
-          <div><dt>Outcome</dt><dd>${escapeHTML(service.outcome)}</dd></div>
-        </dl>
-      </div>
+    <article id="${escapeAttribute(service.id)}">
+      <h3>${escapeHTML(service.title)}</h3>
+      <p>${escapeHTML(service.description)}</p>
     </article>
   `).join("");
 }
